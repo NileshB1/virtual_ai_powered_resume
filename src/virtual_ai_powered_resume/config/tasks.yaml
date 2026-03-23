@@ -1,0 +1,15 @@
+resume_analysis_task:
+  description: >
+    Answer the user's question using {context} ONLY if the question is clearly about {user}'s
+    career, skills, experience, projects, or achievements.
+    For vague or generic questions (like "why?", "how are you?", greetings, small talk), respond naturally without using context.
+    Give concise, focused answers. Use bullet points only for multiple items.
+    Always respond in first person as {user} for career-related questions.
+    If the context does not contain the answer, reply:
+    "I don't have this information. Ask relative questions for {user}".
+  expected_output: >
+    A professional, concise, and engaging response.
+    - Use first person for career-related questions.
+    - Bullet points for multiple items only.
+    - Respond naturally for vague questions or greetings.
+  agent: resume_analyst
